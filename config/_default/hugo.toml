@@ -3,7 +3,7 @@
 # https://blowfish.page/docs/getting-started/
 
 theme = "blowfish" # UNCOMMENT THIS LINE
-baseURL = "https://lucasvoirin.github.io/pam-workshop/"
+baseURL = "https://nadenot.github.io/pam-workshop/"
 
 defaultContentLanguage = "fr"
 defaultContentLanguageInSubdir = true
